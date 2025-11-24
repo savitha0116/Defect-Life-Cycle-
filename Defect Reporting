@@ -1,0 +1,20 @@
+            Defect Reporting and its sample template.
+Defect Reporting is the process of identifying, documenting, and communicating defects or bugs found during software testing. Effective defect reporting is crucial to ensure that defects are tracked, prioritized, and resolved efficiently.
+Defect Report Template:
+A typical defect report includes the following elements:
+Defect Report Template:
+A typical defect report includes the following elements:
+
+1. Defect ID: Unique identifier for the defect
+2. Title/Summary: Brief description of the defect
+3. Severity: Priority level (e.g., Critical, Major, Minor)
+4. Description: Detailed explanation of the defect, including:
+    - Steps to reproduce
+    - Expected behavior
+    - Actual behavior
+5. Environment: Details about the testing environment (e.g., OS, browser, device)
+6. Attachments: Screenshots, videos, or other relevant files
+7. Status: Current status (e.g., New, Open, In Progress, Resolved)
+8. Assigned To: Developer or team responsible for fixing the defect
+9. Reported By: Tester who reported the defect
+10. Reported Date: Date the defect was reported
